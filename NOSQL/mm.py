@@ -1,0 +1,23 @@
+label_info = {
+    0:  {"crop": "APPLE",        "fertilizer": "UREA"},
+    1:  {"crop": "BANANA",       "fertilizer": "DAP"},
+    2:  {"crop": "BLACK GRAM",   "fertilizer": "DAP"},
+    3:  {"crop": "CHICK PEA",    "fertilizer": "UREA"},
+    4:  {"crop": "COCONUT",      "fertilizer": "NPK"},
+    5:  {"crop": "COFFEE",       "fertilizer": "COMPOST"},
+    6:  {"crop": "COTTON",       "fertilizer": "UREA"},
+    7:  {"crop": "GRAPES",       "fertilizer": "POTASH"},
+    8:  {"crop": "JUTE",         "fertilizer": "NPK"},
+    9:  {"crop": "KIDNEY BEANS", "fertilizer": "DAP"},
+    10: {"crop": "LENTIL",       "fertilizer": "UREA"},
+    11: {"crop": "MAIZE",        "fertilizer": "NPK"},
+    12: {"crop": "MANGO",        "fertilizer": "COMPOST"},
+    13: {"crop": "MOTHBEANS",    "fertilizer": "DAP"},
+    14: {"crop": "MUSKMELON",    "fertilizer": "UREA"},
+    15: {"crop": "ORANGE",       "fertilizer": "POTASH"},
+    16: {"crop": "PAPAYA",       "fertilizer": "NPK"},
+    17: {"crop": "PIGEON PEA",   "fertilizer": "DAP"},
+    18: {"crop": "POMEGRANATE",  "fertilizer": "UREA"},
+    19: {"crop": "WATERMELON",   "fertilizer": "POTASH"},
+    20: {"crop": "RICE",         "fertilizer": "DAP"}
+}
